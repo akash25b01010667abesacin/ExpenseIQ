@@ -11,5 +11,6 @@ backend/*.db
 __pycache__/
 .pytest_cache/
 .vercel/
+.netlify/
 
 

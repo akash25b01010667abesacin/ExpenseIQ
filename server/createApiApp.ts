@@ -25,6 +25,9 @@ function getCandidateRoots(): string[] {
   if (typeof __dirname === 'string' && __dirname) {
     roots.push(__dirname, path.resolve(__dirname, '..'), path.resolve(__dirname, '../..'));
   }
+  if (process.env.LAMBDA_TASK_ROOT) {
+    roots.push(process.env.LAMBDA_TASK_ROOT);
+  }
   roots.push('/var/task');
   return Array.from(new Set(roots));
 }
@@ -59,7 +62,14 @@ export function logServerError(context: string, err: unknown, meta?: Record<stri
 }
 
 const IS_VERCEL = Boolean(process.env.VERCEL || process.env.NOW_REGION);
-const DATA_DIR = IS_VERCEL
+const IS_NETLIFY = Boolean(
+  process.env.NETLIFY ||
+  process.env.NETLIFY_LOCAL ||
+  process.env.LAMBDA_TASK_ROOT ||
+  process.env.AWS_LAMBDA_FUNCTION_NAME
+);
+const IS_SERVERLESS = IS_VERCEL || IS_NETLIFY;
+const DATA_DIR = IS_SERVERLESS
   ? path.join(os.tmpdir(), 'expenseiq_data')
   : path.resolve(process.cwd(), 'data');
 const STORE_PATH = path.resolve(DATA_DIR, 'expenseiq_store.json');
@@ -497,7 +507,7 @@ function createInitialStore(): PersistedStore {
 }
 
 function loadStore(): PersistedStore {
-  if (IS_VERCEL && memoryStore) {
+  if (IS_SERVERLESS && memoryStore) {
     return memoryStore;
   }
   if (fs.existsSync(STORE_PATH)) {
@@ -684,7 +694,7 @@ function buildDashboard(store: PersistedStore, year: number, month: number): Das
     database_mode: process.env.ORACLE_DSN ? 'oracle_configured' : 'local_dev_adapter',
     database_notice: process.env.ORACLE_DSN
       ? 'Oracle DSN configured — run FastAPI backend (backend/main.py) for direct Oracle 19c/21c connection'
-      : IS_VERCEL
+      : IS_SERVERLESS
       ? 'Serverless runtime mode (ephemeral /tmp storage seeded from dataset/cleaned_expenses.csv)'
       : 'Local development mode (JSON/CSV adapter seeded from dataset/cleaned_expenses.csv; Oracle integration pending)',
   };
@@ -705,14 +715,14 @@ export function createApiApp(): Express {
   try {
     loadStore();
   } catch (err) {
-    logServerError('store_warmup_failed', err, { isVercel: IS_VERCEL });
+    logServerError('store_warmup_failed', err, { isServerless: IS_SERVERLESS, isVercel: IS_VERCEL, isNetlify: IS_NETLIFY });
   }
 
   app.get('/api/health', (_req: Request, res: Response) => {
     res.json({
       status: 'ok',
       app: 'ExpenseIQ',
-      runtime: IS_VERCEL ? 'vercel_serverless' : 'node_server',
+      runtime: IS_NETLIFY ? 'netlify_serverless' : IS_VERCEL ? 'vercel_serverless' : 'node_server',
       database_mode: process.env.ORACLE_DSN ? 'oracle_configured' : 'local_dev_adapter',
     });
   });
