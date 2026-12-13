@@ -1,8 +1,7 @@
-import express, { type Express, type Request, type Response } from 'express';
+import express, { type Express, type NextFunction, type Request, type Response } from 'express';
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
-import { fileURLToPath } from 'url';
 import type {
   BudgetAlert,
   CategoryBudgetRow,
@@ -19,21 +18,44 @@ import type {
   UserProfile,
 } from '../src/types/finance';
 
-const MODULE_DIR = path.dirname(fileURLToPath(import.meta.url));
-const CANDIDATE_ROOTS = [
-  process.cwd(),
-  path.resolve(MODULE_DIR, '..'),
-  path.resolve(MODULE_DIR, '../..'),
-];
+declare const __dirname: string | undefined;
+
+function getCandidateRoots(): string[] {
+  const roots: string[] = [process.cwd()];
+  if (typeof __dirname === 'string' && __dirname) {
+    roots.push(__dirname, path.resolve(__dirname, '..'), path.resolve(__dirname, '../..'));
+  }
+  roots.push('/var/task');
+  return Array.from(new Set(roots));
+}
 
 function resolveExistingFile(relativePath: string): string {
-  for (const root of CANDIDATE_ROOTS) {
+  for (const root of getCandidateRoots()) {
     const candidate = path.resolve(root, relativePath);
     if (fs.existsSync(candidate)) {
       return candidate;
     }
   }
   return path.resolve(process.cwd(), relativePath);
+}
+
+export function sanitizeErrorMessage(err: unknown): string {
+  const raw = err instanceof Error ? err.message : String(err || 'Unknown server error');
+  return raw
+    .replace(/(password|pwd|token|secret|key|dsn)\s*[:=]\s*[^\s,;]+/gi, '$1=[REDACTED]')
+    .replace(/:\/\/[^@\s]+@/g, '://[REDACTED]@');
+}
+
+export function logServerError(context: string, err: unknown, meta?: Record<string, unknown>): void {
+  const payload = {
+    timestamp: new Date().toISOString(),
+    level: 'error',
+    context,
+    message: sanitizeErrorMessage(err),
+    errorName: err instanceof Error ? err.name : 'Error',
+    ...(meta || {}),
+  };
+  console.error(JSON.stringify(payload));
 }
 
 const IS_VERCEL = Boolean(process.env.VERCEL || process.env.NOW_REGION);
@@ -436,6 +458,11 @@ function createInitialStore(): PersistedStore {
   } else if (fs.existsSync(SAMPLE_CSV_PATH)) {
     const sampleCsv = fs.readFileSync(SAMPLE_CSV_PATH, 'utf-8');
     transactions = cleanCsvAndBuildReport(sampleCsv).rows;
+  } else {
+    logServerError('seed_dataset_missing', new Error('No cleaned_expenses.csv or sample_expenses.csv found in runtime bundle.'), {
+      cwd: process.cwd(),
+      isVercel: IS_VERCEL,
+    });
   }
 
   transactions.sort((a, b) => b.transaction_date.localeCompare(a.transaction_date) || b.transaction_id.localeCompare(a.transaction_id));
@@ -675,7 +702,11 @@ export function createApiApp(): Express {
   const app = express();
   app.use(express.json({ limit: '5mb' }));
 
-  loadStore();
+  try {
+    loadStore();
+  } catch (err) {
+    logServerError('store_warmup_failed', err, { isVercel: IS_VERCEL });
+  }
 
   app.get('/api/health', (_req: Request, res: Response) => {
     res.json({
@@ -1111,6 +1142,23 @@ export function createApiApp(): Express {
   app.post('/api/reset-demo', (_req: Request, res: Response) => {
     const store = createInitialStore();
     res.json({ status: 'reset', transaction_count: store.transactions.length });
+  });
+
+  app.use('/api/*', (req: Request, res: Response) => {
+    res.status(404).json({ error: `API route not found: ${req.method} ${req.originalUrl}` });
+  });
+
+  app.use((err: unknown, req: Request, res: Response, _next: NextFunction) => {
+    logServerError('express_route_error', err, {
+      method: req.method,
+      path: req.path,
+    });
+    if (!res.headersSent) {
+      res.status(500).json({
+        error: 'Internal server error',
+        path: req.path,
+      });
+    }
   });
 
   return app;
