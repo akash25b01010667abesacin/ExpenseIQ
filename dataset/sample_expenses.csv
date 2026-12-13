@@ -1,0 +1,562 @@
+transaction_id,transaction_date,description,amount,transaction_type,category,payment_method,merchant_name,refund_reference,notes
+TXN-00001,2025-12-01,Monthly Salary Credit - TechCorp India,84000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00002,2025-12-14,Freelance Analytics Consulting Payout,18500,Income,Freelance,Net Banking,Client Retainer,,Analytics deliverable
+TXN-00003,2025-12-24,Swiggy Food Delivery,328.52,Expense,Food,UPI,Swiggy,,Monthly recurring
+TXN-00004,2025-12-24,Haldiram Snacks & Sweets,632.56,Expense,Food,UPI,Haldiram,,Work commute
+TXN-00005,2025-12-01,BESCOM Electricity Bill Payment,1309.28,Expense,Bills,UPI,BESCOM,,Work commute
+TXN-00006,2025-12-18,Udemy Technical Course,618.01,Expense,Education,Cash,Udemy,,Weekend order
+TXN-00007,2025-12-08,BookMyShow Movie Tickets,649.53,Expense,Entertainment,Credit Card,BookMyShow,,
+TXN-00008,2025-12-14,Haldiram Snacks & Sweets,389.71,Expense,Food,UPI,Haldiram,,Monthly recurring
+TXN-00009,2025-12-03,Amazon India Order,1722.76,Expense,Shopping,Credit Card,Amazon,,Verified receipt
+TXN-00010,2025-12-26,Crossword Technical Books,417.8,Expense,Education,Debit Card,Crossword,,Work commute
+TXN-00011,2025-12-03,Blinkit Express Grocery,404.98,Expense,Food,Cash,Blinkit,,Work commute
+TXN-00012,2025-12-07,Nykaa Personal Care,1125.03,Expense,Shopping,UPI,Nykaa,,Weekend order
+TXN-00013,2025-12-03,Rapido Bike Taxi,143.36,Expense,Travel,UPI,Rapido,,Personal spend
+TXN-00014,2025-12-21,DMRC Metro Smart Card Recharge,533.64,Expense,Travel,UPI,Delhi Metro,,Verified receipt
+TXN-00015,2025-12-22,Flipkart Marketplace Purchase,1146.8,Expense,Shopping,Cash,Flipkart,,Weekend order
+TXN-00016,2025-12-21,DMart Household & Provisions,1335.06,Expense,Food,Cash,DMart,,Monthly recurring
+TXN-00017,2025-12-13,Blinkit Express Grocery,269.57,Expense,Food,Cash,Blinkit,,Weekend order
+TXN-00018,2025-12-22,Tata 1mg Prescription Order,761.02,Expense,Healthcare,UPI,Tata 1mg,,Monthly recurring
+TXN-00019,2025-12-11,Starbucks Coffee,398.31,Expense,Food,UPI,Starbucks,,Monthly recurring
+TXN-00020,2025-12-07,Thyrocare Preventive Health Check,1751.73,Expense,Healthcare,Debit Card,Thyrocare,,Weekend order
+TXN-00021,2025-12-09,Jio Mobile & Fiber Recharge,654.85,Expense,Bills,Cash,Jio,,Work commute
+TXN-00022,2025-12-24,Amazon Prime Membership,299.0,Expense,Entertainment,Net Banking,Prime Video,,Personal spend
+TXN-00023,2025-12-05,Flipkart Marketplace Purchase,1826.18,Expense,Shopping,UPI,Flipkart,,
+TXN-00024,2025-12-21,Zomato Dinner Order,318.79,Expense,Food,Cash,Zomato,,Personal spend
+TXN-00025,2025-12-13,Udemy Technical Course,773.38,Expense,Education,Debit Card,Udemy,,Work commute
+TXN-00026,2025-12-28,Indian Oil Petrol Refill,2102.13,Expense,Travel,Cash,Indian Oil,,Weekend order
+TXN-00027,2025-12-29,Haldiram Snacks & Sweets,476.27,Expense,Food,Credit Card,Haldiram,,Weekend order
+TXN-00028,2025-12-10,Amazon India Order,1906.46,Expense,Shopping,Debit Card,Amazon,,
+TXN-00029,2025-12-25,Indian Oil Petrol Refill,803.71,Expense,Travel,UPI,Indian Oil,,Weekend order
+TXN-00030,2025-12-17,IRCTC Train Ticket Booking,1637.49,Expense,Travel,UPI,IRCTC,,Verified receipt
+TXN-00031,2025-12-31,DMart Household & Provisions,2701.91,Expense,Food,Net Banking,DMart,,
+TXN-00032,2025-12-16,Crossword Technical Books,396.94,Expense,Education,Credit Card,Crossword,,Verified receipt
+TXN-00033,2025-12-08,Uber Cab Ride,436.08,Expense,Travel,UPI,Uber,,
+TXN-00034,2025-12-25,Netflix Monthly Subscription,578.91,Expense,Entertainment,UPI,Netflix,,Monthly recurring
+TXN-00035,2025-12-06,Indane LPG Cylinder Booking,876.51,Expense,Bills,Net Banking,Indane Gas,,Personal spend
+TXN-00036,2025-12-25,Indian Oil Petrol Refill,1740.88,Expense,Travel,UPI,Indian Oil,,Weekend order
+TXN-00037,2025-12-22,DMRC Metro Smart Card Recharge,459.95,Expense,Travel,Debit Card,Delhi Metro,,Work commute
+TXN-00038,2025-12-08,BESCOM Electricity Bill Payment,1531.99,Expense,Bills,Credit Card,BESCOM,,
+TXN-00039,2025-12-19,Tata 1mg Prescription Order,619.5,Expense,Healthcare,UPI,Tata 1mg,,Weekend order
+TXN-00040,2025-12-03,Zomato Dinner Order,825.69,Expense,Food,Credit Card,Zomato,,
+TXN-00041,2025-12-09,Spotify Premium Plan,159.14,Expense,Entertainment,UPI,Spotify,,Work commute
+TXN-00042,2025-12-30,Haldiram Snacks & Sweets,628.25,Expense,Food,Net Banking,Haldiram,,Personal spend
+TXN-00043,2025-12-18,Amazon Order Return Refund,1250.0,Refund,Shopping,UPI,Amazon,TXN-00033,Returned damaged item
+TXN-00044,2026-01-01,Monthly Salary Credit - TechCorp India,78000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00045,2026-01-26,DMRC Metro Smart Card Recharge,362.82,Expense,Travel,UPI,Delhi Metro,,
+TXN-00046,2026-01-14,Airtel Postpaid Bill,663.44,Expense,Bills,Cash,Airtel,,
+TXN-00047,2026-01-13,Swiggy Food Delivery,573.24,Expense,Food,UPI,Swiggy,,Monthly recurring
+TXN-00048,2026-01-18,Ola Auto & Cab,224.58,Expense,Travel,Debit Card,Ola,,Monthly recurring
+TXN-00049,2026-01-08,DMRC Metro Smart Card Recharge,549.79,Expense,Travel,UPI,Delhi Metro,,Personal spend
+TXN-00050,2026-01-02,Apollo Pharmacy Medicines,1029.1,Expense,Healthcare,Net Banking,Apollo Pharmacy,,
+TXN-00051,2026-01-28,Starbucks Coffee,353.82,Expense,Food,Debit Card,Starbucks,,Personal spend
+TXN-00052,2026-01-28,Jio Mobile & Fiber Recharge,759.42,Expense,Bills,UPI,Jio,,Monthly recurring
+TXN-00053,2026-01-13,Amazon India Order,1338.43,Expense,Shopping,Debit Card,Amazon,,Verified receipt
+TXN-00054,2026-01-22,Indane LPG Cylinder Booking,921.84,Expense,Bills,UPI,Indane Gas,,Monthly recurring
+TXN-00055,2026-01-31,Ola Auto & Cab,107.54,Expense,Travel,Cash,Ola,,Work commute
+TXN-00056,2026-01-11,Haldiram Snacks & Sweets,265.15,Expense,Food,Net Banking,Haldiram,,Personal spend
+TXN-00057,2026-01-06,PVR IMAX Tickets & Popcorn,523.8,Expense,Entertainment,Net Banking,PVR Cinemas,,
+TXN-00058,2026-01-20,Swiggy Food Delivery,216.7,Expense,Food,UPI,Swiggy,,Personal spend
+TXN-00059,2026-01-08,DMart Household & Provisions,2252.57,Expense,Food,UPI,DMart,,Work commute
+TXN-00060,2026-01-22,Blinkit Express Grocery,420.16,Expense,Food,Net Banking,Blinkit,,Verified receipt
+TXN-00061,2026-01-22,Ola Auto & Cab,304.86,Expense,Travel,UPI,Ola,,Verified receipt
+TXN-00062,2026-01-22,Flipkart Marketplace Purchase,2207.05,Expense,Shopping,Debit Card,Flipkart,,Verified receipt
+TXN-00063,2026-01-15,Swiggy Food Delivery,515.43,Expense,Food,Net Banking,Swiggy,,
+TXN-00064,2026-01-07,DMart Household & Provisions,2088.24,Expense,Food,UPI,DMart,,Verified receipt
+TXN-00065,2026-01-12,Zomato Dinner Order,403.79,Expense,Food,Debit Card,Zomato,,Work commute
+TXN-00066,2026-01-26,Indian Oil Petrol Refill,1611.76,Expense,Travel,UPI,Indian Oil,,Weekend order
+TXN-00067,2026-01-30,Thyrocare Preventive Health Check,1762.07,Expense,Healthcare,UPI,Thyrocare,,Verified receipt
+TXN-00068,2026-01-24,Swiggy Food Delivery,478.74,Expense,Food,Credit Card,Swiggy,,Verified receipt
+TXN-00069,2026-01-23,Coursera Certification Fee,2082.24,Expense,Education,Cash,Coursera,,Weekend order
+TXN-00070,2026-01-16,Indian Oil Petrol Refill,926.91,Expense,Travel,UPI,Indian Oil,,
+TXN-00071,2026-01-02,Airtel Postpaid Bill,500.42,Expense,Bills,UPI,Airtel,,Weekend order
+TXN-00072,2026-01-24,Ola Auto & Cab,222.55,Expense,Travel,Cash,Ola,,Personal spend
+TXN-00073,2026-01-04,Apollo Pharmacy Medicines,331.05,Expense,Healthcare,Cash,Apollo Pharmacy,,Monthly recurring
+TXN-00074,2026-01-27,Netflix Monthly Subscription,554.38,Expense,Entertainment,Net Banking,Netflix,,Monthly recurring
+TXN-00075,2026-01-02,Jio Mobile & Fiber Recharge,722.3,Expense,Bills,UPI,Jio,,Verified receipt
+TXN-00076,2026-01-08,IRCTC Train Ticket Booking,1750.52,Expense,Travel,Credit Card,IRCTC,,Work commute
+TXN-00077,2026-01-24,Indane LPG Cylinder Booking,865.46,Expense,Bills,UPI,Indane Gas,,Monthly recurring
+TXN-00078,2026-01-01,Blinkit Express Grocery,226.09,Expense,Food,Credit Card,Blinkit,,Personal spend
+TXN-00079,2026-01-06,Rapido Bike Taxi,135.55,Expense,Travel,UPI,Rapido,,Personal spend
+TXN-00080,2026-01-16,Starbucks Coffee,350.06,Expense,Food,Debit Card,Starbucks,,Verified receipt
+TXN-00081,2026-01-08,Ola Auto & Cab,97.1,Expense,Travel,UPI,Ola,,Personal spend
+TXN-00082,2026-01-28,Myntra Apparel Purchase,851.8,Expense,Shopping,Credit Card,Myntra,,Verified receipt
+TXN-00083,2026-01-22,BookMyShow Movie Tickets,968.69,Expense,Entertainment,Net Banking,BookMyShow,,Verified receipt
+TXN-00084,2026-01-29,Swiggy Food Delivery,704.02,Expense,Food,UPI,Swiggy,,Work commute
+TXN-00085,2026-02-01,Monthly Salary Credit - TechCorp India,78000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00086,2026-02-14,Freelance Analytics Consulting Payout,15000,Income,Freelance,Net Banking,Client Retainer,,Analytics deliverable
+TXN-00087,2026-02-20,Swiggy Food Delivery,414.66,Expense,Food,Cash,Swiggy,,Verified receipt
+TXN-00088,2026-02-17,Indane LPG Cylinder Booking,861.56,Expense,Bills,Net Banking,Indane Gas,,Monthly recurring
+TXN-00089,2026-02-23,Uber Cab Ride,276.98,Expense,Travel,Net Banking,Uber,,Work commute
+TXN-00090,2026-02-14,Rapido Bike Taxi,53.05,Expense,Travel,Cash,Rapido,,Verified receipt
+TXN-00091,2026-02-22,Crossword Technical Books,1117.77,Expense,Education,Cash,Crossword,,Verified receipt
+TXN-00092,2026-02-22,Amazon Prime Membership,299.0,Expense,Entertainment,Debit Card,Prime Video,,Weekend order
+TXN-00093,2026-02-05,Indian Oil Petrol Refill,826.13,Expense,Travel,Cash,Indian Oil,,Personal spend
+TXN-00094,2026-02-19,DMart Household & Provisions,1627.14,Expense,Food,Net Banking,DMart,,
+TXN-00095,2026-02-07,Rapido Bike Taxi,94.44,Expense,Travel,Net Banking,Rapido,,Work commute
+TXN-00096,2026-02-15,Croma Electronics Accessories,2491.22,Expense,Shopping,UPI,Croma,,Work commute
+TXN-00097,2026-02-22,Jio Mobile & Fiber Recharge,632.92,Expense,Bills,Net Banking,Jio,,Weekend order
+TXN-00098,2026-02-03,Crossword Technical Books,1092.03,Expense,Education,UPI,Crossword,,Weekend order
+TXN-00099,2026-02-26,Ola Auto & Cab,149.74,Expense,Travel,UPI,Ola,,
+TXN-00100,2026-02-20,DMRC Metro Smart Card Recharge,539.9,Expense,Travel,UPI,Delhi Metro,,Personal spend
+TXN-00101,2026-02-07,Indane LPG Cylinder Booking,921.83,Expense,Bills,Debit Card,Indane Gas,,Personal spend
+TXN-00102,2026-02-05,Flipkart Marketplace Purchase,2236.62,Expense,Shopping,UPI,Flipkart,,
+TXN-00103,2026-02-06,Jio Mobile & Fiber Recharge,920.64,Expense,Bills,Cash,Jio,,Work commute
+TXN-00104,2026-02-18,BESCOM Electricity Bill Payment,1573.64,Expense,Bills,UPI,BESCOM,,Personal spend
+TXN-00105,2026-02-15,Starbucks Coffee,470.25,Expense,Food,Net Banking,Starbucks,,Work commute
+TXN-00106,2026-02-20,Croma Electronics Accessories,3833.84,Expense,Shopping,Net Banking,Croma,,Personal spend
+TXN-00107,2026-02-06,Medical Store First Aid,514.39,Expense,Healthcare,Debit Card,City Medical Store,,Personal spend
+TXN-00108,2026-02-27,Ola Auto & Cab,281.3,Expense,Travel,Net Banking,Ola,,Personal spend
+TXN-00109,2026-02-15,Rapido Bike Taxi,53.91,Expense,Travel,Credit Card,Rapido,,Monthly recurring
+TXN-00110,2026-02-11,Rapido Bike Taxi,147.7,Expense,Travel,UPI,Rapido,,Monthly recurring
+TXN-00111,2026-02-13,Zomato Dinner Order,681.89,Expense,Food,Cash,Zomato,,Monthly recurring
+TXN-00112,2026-02-14,Blinkit Express Grocery,298.82,Expense,Food,Debit Card,Blinkit,,Personal spend
+TXN-00113,2026-02-27,Zomato Dinner Order,495.7,Expense,Food,Net Banking,Zomato,,Weekend order
+TXN-00114,2026-02-25,Starbucks Coffee,445.44,Expense,Food,Debit Card,Starbucks,,
+TXN-00115,2026-02-25,Myntra Apparel Purchase,1557.36,Expense,Shopping,Debit Card,Myntra,,Work commute
+TXN-00116,2026-02-08,PVR IMAX Tickets & Popcorn,855.94,Expense,Entertainment,Credit Card,PVR Cinemas,,Personal spend
+TXN-00117,2026-02-13,Netflix Monthly Subscription,549.42,Expense,Entertainment,Cash,Netflix,,Personal spend
+TXN-00118,2026-02-15,Starbucks Coffee,538.28,Expense,Food,Net Banking,Starbucks,,Work commute
+TXN-00119,2026-02-19,Blinkit Express Grocery,410.91,Expense,Food,UPI,Blinkit,,
+TXN-00120,2026-02-28,Jio Mobile & Fiber Recharge,783.68,Expense,Bills,UPI,Jio,,Verified receipt
+TXN-00121,2026-02-07,Myntra Apparel Purchase,1699.79,Expense,Shopping,Credit Card,Myntra,,Personal spend
+TXN-00122,2026-02-09,DMRC Metro Smart Card Recharge,533.96,Expense,Travel,Debit Card,Delhi Metro,,
+TXN-00123,2026-02-12,Netflix Monthly Subscription,532.63,Expense,Entertainment,UPI,Netflix,,Weekend order
+TXN-00124,2026-02-01,Starbucks Coffee,546.4,Expense,Food,UPI,Starbucks,,
+TXN-00125,2026-02-08,Coursera Certification Fee,1713.7,Expense,Education,Cash,Coursera,,
+TXN-00126,2026-02-15,Tata 1mg Prescription Order,1271.27,Expense,Healthcare,Credit Card,Tata 1mg,,Monthly recurring
+TXN-00127,2026-02-18,Amazon Order Return Refund,1250.0,Refund,Shopping,UPI,Amazon,TXN-00117,Returned damaged item
+TXN-00128,2026-03-01,Monthly Salary Credit - TechCorp India,78000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00129,2026-03-25,Udemy Technical Course,1145.41,Expense,Education,Credit Card,Udemy,,
+TXN-00130,2026-03-30,Apollo Pharmacy Medicines,617.47,Expense,Healthcare,Cash,Apollo Pharmacy,,Personal spend
+TXN-00131,2026-03-03,Flipkart Marketplace Purchase,2057.47,Expense,Shopping,Cash,Flipkart,,Monthly recurring
+TXN-00132,2026-03-25,Haldiram Snacks & Sweets,372.7,Expense,Food,Cash,Haldiram,,Work commute
+TXN-00133,2026-03-19,Starbucks Coffee,501.31,Expense,Food,Credit Card,Starbucks,,Work commute
+TXN-00134,2026-03-03,Airtel Postpaid Bill,701.38,Expense,Bills,Credit Card,Airtel,,
+TXN-00135,2026-03-04,Water Bill Payment,476.07,Expense,Bills,Credit Card,BWSSB,,Weekend order
+TXN-00136,2026-03-14,Jio Mobile & Fiber Recharge,669.45,Expense,Bills,Net Banking,Jio,,Weekend order
+TXN-00137,2026-03-26,Indian Oil Petrol Refill,2063.35,Expense,Travel,Debit Card,Indian Oil,,Personal spend
+TXN-00138,2026-03-09,Indane LPG Cylinder Booking,882.23,Expense,Bills,UPI,Indane Gas,,
+TXN-00139,2026-03-08,DMRC Metro Smart Card Recharge,500.19,Expense,Travel,Net Banking,Delhi Metro,,Work commute
+TXN-00140,2026-03-01,Myntra Apparel Purchase,1786.97,Expense,Shopping,Credit Card,Myntra,,Monthly recurring
+TXN-00141,2026-03-12,Spotify Premium Plan,166.87,Expense,Entertainment,Credit Card,Spotify,,Verified receipt
+TXN-00142,2026-03-18,Crossword Technical Books,388.83,Expense,Education,UPI,Crossword,,
+TXN-00143,2026-03-14,IRCTC Train Ticket Booking,1402.73,Expense,Travel,UPI,IRCTC,,Weekend order
+TXN-00144,2026-03-15,Water Bill Payment,605.46,Expense,Bills,UPI,BWSSB,,Verified receipt
+TXN-00145,2026-03-23,DMRC Metro Smart Card Recharge,297.32,Expense,Travel,Cash,Delhi Metro,,Work commute
+TXN-00146,2026-03-18,Croma Electronics Accessories,2810.85,Expense,Shopping,Debit Card,Croma,,Weekend order
+TXN-00147,2026-03-12,Thyrocare Preventive Health Check,1813.41,Expense,Healthcare,Credit Card,Thyrocare,,Verified receipt
+TXN-00148,2026-03-04,Ola Auto & Cab,306.39,Expense,Travel,Credit Card,Ola,,
+TXN-00149,2026-03-07,Spotify Premium Plan,131.98,Expense,Entertainment,Debit Card,Spotify,,Verified receipt
+TXN-00150,2026-03-04,Thyrocare Preventive Health Check,1982.25,Expense,Healthcare,Credit Card,Thyrocare,,Monthly recurring
+TXN-00151,2026-03-10,Flipkart Marketplace Purchase,438.63,Expense,Shopping,Net Banking,Flipkart,,Monthly recurring
+TXN-00152,2026-03-02,Uber Cab Ride,319.21,Expense,Travel,Cash,Uber,,Monthly recurring
+TXN-00153,2026-03-28,Netflix Monthly Subscription,500.84,Expense,Entertainment,Credit Card,Netflix,,Personal spend
+TXN-00154,2026-03-11,Water Bill Payment,386.37,Expense,Bills,UPI,BWSSB,,Verified receipt
+TXN-00155,2026-03-27,BESCOM Electricity Bill Payment,1261.08,Expense,Bills,Debit Card,BESCOM,,
+TXN-00156,2026-03-05,Apollo Pharmacy Medicines,420.53,Expense,Healthcare,Net Banking,Apollo Pharmacy,,Verified receipt
+TXN-00157,2026-03-04,Zomato Dinner Order,589.49,Expense,Food,Debit Card,Zomato,,Work commute
+TXN-00158,2026-03-25,Coursera Certification Fee,2387.9,Expense,Education,Debit Card,Coursera,,Personal spend
+TXN-00159,2026-03-14,Indian Oil Petrol Refill,1019.15,Expense,Travel,Net Banking,Indian Oil,,
+TXN-00160,2026-03-31,Udemy Technical Course,1097.33,Expense,Education,Cash,Udemy,,Monthly recurring
+TXN-00161,2026-03-03,IRCTC Train Ticket Booking,756.26,Expense,Travel,UPI,IRCTC,,Work commute
+TXN-00162,2026-03-01,Zomato Dinner Order,487.79,Expense,Food,Cash,Zomato,,Work commute
+TXN-00163,2026-03-02,Airtel Postpaid Bill,591.59,Expense,Bills,Cash,Airtel,,Verified receipt
+TXN-00164,2026-03-22,BESCOM Electricity Bill Payment,1546.82,Expense,Bills,Credit Card,BESCOM,,Weekend order
+TXN-00165,2026-03-14,Tata 1mg Prescription Order,476.1,Expense,Healthcare,UPI,Tata 1mg,,Weekend order
+TXN-00166,2026-03-27,BigBasket Weekly Groceries,898.91,Expense,Food,UPI,BigBasket,,Monthly recurring
+TXN-00167,2026-03-24,Indian Oil Petrol Refill,1901.21,Expense,Travel,Credit Card,Indian Oil,,Personal spend
+TXN-00168,2026-03-23,Blinkit Express Grocery,285.96,Expense,Food,Debit Card,Blinkit,,Verified receipt
+TXN-00169,2026-04-01,Monthly Salary Credit - TechCorp India,78000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00170,2026-04-14,Freelance Analytics Consulting Payout,18500,Income,Freelance,Net Banking,Client Retainer,,Analytics deliverable
+TXN-00171,2026-04-15,BookMyShow Movie Tickets,428.27,Expense,Entertainment,UPI,BookMyShow,,Personal spend
+TXN-00172,2026-04-09,Nykaa Personal Care,378.45,Expense,Shopping,UPI,Nykaa,,Weekend order
+TXN-00173,2026-04-25,Apollo Pharmacy Medicines,1053.46,Expense,Healthcare,Credit Card,Apollo Pharmacy,,Work commute
+TXN-00174,2026-04-25,Starbucks Coffee,337.3,Expense,Food,Net Banking,Starbucks,,Weekend order
+TXN-00175,2026-04-06,Airtel Postpaid Bill,897.78,Expense,Bills,Debit Card,Airtel,,Weekend order
+TXN-00176,2026-04-16,Netflix Monthly Subscription,551.19,Expense,Entertainment,Credit Card,Netflix,,Verified receipt
+TXN-00177,2026-04-06,Starbucks Coffee,379.05,Expense,Food,Cash,Starbucks,,Personal spend
+TXN-00178,2026-04-13,IRCTC Train Ticket Booking,2036.45,Expense,Travel,Net Banking,IRCTC,,
+TXN-00179,2026-04-11,BESCOM Electricity Bill Payment,1579.08,Expense,Bills,UPI,BESCOM,,Personal spend
+TXN-00180,2026-04-22,Netflix Monthly Subscription,629.41,Expense,Entertainment,Debit Card,Netflix,,Personal spend
+TXN-00181,2026-04-17,Zomato Dinner Order,456.01,Expense,Food,Debit Card,Zomato,,Weekend order
+TXN-00182,2026-04-07,BESCOM Electricity Bill Payment,1604.0,Expense,Bills,UPI,BESCOM,,Verified receipt
+TXN-00183,2026-04-04,Water Bill Payment,330.39,Expense,Bills,Cash,BWSSB,,Work commute
+TXN-00184,2026-04-06,IRCTC Train Ticket Booking,1055.96,Expense,Travel,UPI,IRCTC,,Work commute
+TXN-00185,2026-04-08,BESCOM Electricity Bill Payment,2836.84,Expense,Bills,UPI,BESCOM,,Personal spend
+TXN-00186,2026-04-27,Haldiram Snacks & Sweets,307.75,Expense,Food,Cash,Haldiram,,Verified receipt
+TXN-00187,2026-04-14,Amazon Prime Membership,299.0,Expense,Entertainment,Debit Card,Prime Video,,Monthly recurring
+TXN-00188,2026-04-05,Indane LPG Cylinder Booking,888.36,Expense,Bills,Net Banking,Indane Gas,,Work commute
+TXN-00189,2026-04-03,Starbucks Coffee,364.59,Expense,Food,Debit Card,Starbucks,,Verified receipt
+TXN-00190,2026-04-27,Amazon Prime Membership,299.0,Expense,Entertainment,Cash,Prime Video,,Verified receipt
+TXN-00191,2026-04-28,Medical Store First Aid,222.81,Expense,Healthcare,Net Banking,City Medical Store,,Personal spend
+TXN-00192,2026-04-18,Myntra Apparel Purchase,2378.08,Expense,Shopping,Debit Card,Myntra,,Personal spend
+TXN-00193,2026-04-23,Flipkart Marketplace Purchase,1067.89,Expense,Shopping,Debit Card,Flipkart,,Monthly recurring
+TXN-00194,2026-04-11,BESCOM Electricity Bill Payment,2416.0,Expense,Bills,Cash,BESCOM,,Personal spend
+TXN-00195,2026-04-16,Flipkart Marketplace Purchase,3101.47,Expense,Shopping,UPI,Flipkart,,Work commute
+TXN-00196,2026-04-28,Thyrocare Preventive Health Check,1029.57,Expense,Healthcare,Debit Card,Thyrocare,,
+TXN-00197,2026-04-01,BookMyShow Movie Tickets,813.47,Expense,Entertainment,Debit Card,BookMyShow,,Weekend order
+TXN-00198,2026-04-16,Swiggy Food Delivery,602.02,Expense,Food,Credit Card,Swiggy,,Verified receipt
+TXN-00199,2026-04-21,College Exam & Semester Fee,2016.85,Expense,Education,Credit Card,IIT Portal,,Weekend order
+TXN-00200,2026-04-11,BookMyShow Movie Tickets,756.08,Expense,Entertainment,Debit Card,BookMyShow,,Work commute
+TXN-00201,2026-04-03,DMart Household & Provisions,1478.23,Expense,Food,Cash,DMart,,Verified receipt
+TXN-00202,2026-04-03,IRCTC Train Ticket Booking,1296.24,Expense,Travel,UPI,IRCTC,,Weekend order
+TXN-00203,2026-04-06,Blinkit Express Grocery,473.12,Expense,Food,UPI,Blinkit,,
+TXN-00204,2026-04-10,Amazon India Order,1650.85,Expense,Shopping,Debit Card,Amazon,,Monthly recurring
+TXN-00205,2026-04-14,Indian Oil Petrol Refill,1462.08,Expense,Travel,UPI,Indian Oil,,Monthly recurring
+TXN-00206,2026-04-20,Swiggy Food Delivery,650.25,Expense,Food,Net Banking,Swiggy,,Weekend order
+TXN-00207,2026-04-30,DMRC Metro Smart Card Recharge,433.26,Expense,Travel,UPI,Delhi Metro,,Personal spend
+TXN-00208,2026-04-09,DMRC Metro Smart Card Recharge,466.74,Expense,Travel,Debit Card,Delhi Metro,,Verified receipt
+TXN-00209,2026-04-03,Spotify Premium Plan,145.5,Expense,Entertainment,Credit Card,Spotify,,Work commute
+TXN-00210,2026-04-14,IRCTC Train Ticket Booking,1796.11,Expense,Travel,Debit Card,IRCTC,,Verified receipt
+TXN-00211,2026-04-18,Amazon Order Return Refund,1250.0,Refund,Shopping,UPI,Amazon,TXN-00201,Returned damaged item
+TXN-00212,2026-05-01,Monthly Salary Credit - TechCorp India,78000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00213,2026-05-28,DMRC Metro Smart Card Recharge,393.28,Expense,Travel,UPI,Delhi Metro,,Personal spend
+TXN-00214,2026-05-19,Thyrocare Preventive Health Check,1283.93,Expense,Healthcare,Cash,Thyrocare,,Verified receipt
+TXN-00215,2026-05-22,Starbucks Coffee,396.87,Expense,Food,UPI,Starbucks,,Work commute
+TXN-00216,2026-05-24,DMart Household & Provisions,2067.64,Expense,Food,Credit Card,DMart,,Monthly recurring
+TXN-00217,2026-05-08,Crossword Technical Books,933.86,Expense,Education,Net Banking,Crossword,,Verified receipt
+TXN-00218,2026-05-04,Haldiram Snacks & Sweets,637.5,Expense,Food,Cash,Haldiram,,
+TXN-00219,2026-05-02,DMRC Metro Smart Card Recharge,431.83,Expense,Travel,Cash,Delhi Metro,,Monthly recurring
+TXN-00220,2026-05-11,BigBasket Weekly Groceries,1958.09,Expense,Food,UPI,BigBasket,,Monthly recurring
+TXN-00221,2026-05-18,Starbucks Coffee,526.64,Expense,Food,Credit Card,Starbucks,,Work commute
+TXN-00222,2026-05-27,Amazon Prime Membership,299.0,Expense,Entertainment,Debit Card,Prime Video,,Verified receipt
+TXN-00223,2026-05-15,Amazon India Order,3675.69,Expense,Shopping,UPI,Amazon,,Monthly recurring
+TXN-00224,2026-05-12,Nykaa Personal Care,449.33,Expense,Shopping,Debit Card,Nykaa,,
+TXN-00225,2026-05-04,Indian Oil Petrol Refill,1273.14,Expense,Travel,Cash,Indian Oil,,Weekend order
+TXN-00226,2026-05-13,Indian Oil Petrol Refill,1898.11,Expense,Travel,Credit Card,Indian Oil,,
+TXN-00227,2026-05-01,DMRC Metro Smart Card Recharge,447.82,Expense,Travel,Net Banking,Delhi Metro,,Verified receipt
+TXN-00228,2026-05-21,Coursera Certification Fee,1606.53,Expense,Education,Debit Card,Coursera,,Weekend order
+TXN-00229,2026-05-14,IRCTC Train Ticket Booking,677.52,Expense,Travel,UPI,IRCTC,,
+TXN-00230,2026-05-04,DMRC Metro Smart Card Recharge,238.88,Expense,Travel,Net Banking,Delhi Metro,,Monthly recurring
+TXN-00231,2026-05-12,Croma Electronics Accessories,3313.42,Expense,Shopping,Cash,Croma,,Weekend order
+TXN-00232,2026-05-19,BookMyShow Movie Tickets,825.36,Expense,Entertainment,UPI,BookMyShow,,Personal spend
+TXN-00233,2026-05-16,Starbucks Coffee,456.23,Expense,Food,Credit Card,Starbucks,,
+TXN-00234,2026-05-15,Flipkart Marketplace Purchase,1644.59,Expense,Shopping,UPI,Flipkart,,Verified receipt
+TXN-00235,2026-05-12,Haldiram Snacks & Sweets,479.56,Expense,Food,Cash,Haldiram,,Verified receipt
+TXN-00236,2026-05-09,Blinkit Express Grocery,231.11,Expense,Food,UPI,Blinkit,,Personal spend
+TXN-00237,2026-05-07,Haldiram Snacks & Sweets,522.35,Expense,Food,Net Banking,Haldiram,,
+TXN-00238,2026-05-11,Starbucks Coffee,355.76,Expense,Food,UPI,Starbucks,,Work commute
+TXN-00239,2026-05-27,Uber Cab Ride,395.46,Expense,Travel,UPI,Uber,,Work commute
+TXN-00240,2026-05-11,Ola Auto & Cab,322.31,Expense,Travel,Net Banking,Ola,,
+TXN-00241,2026-05-05,Ola Auto & Cab,252.06,Expense,Travel,UPI,Ola,,
+TXN-00242,2026-05-01,Zomato Dinner Order,453.6,Expense,Food,UPI,Zomato,,Work commute
+TXN-00243,2026-05-06,Amazon India Order,1338.98,Expense,Shopping,UPI,Amazon,,Weekend order
+TXN-00244,2026-05-04,Indane LPG Cylinder Booking,924.57,Expense,Bills,Debit Card,Indane Gas,,Personal spend
+TXN-00245,2026-05-19,Nykaa Personal Care,469.96,Expense,Shopping,Net Banking,Nykaa,,Monthly recurring
+TXN-00246,2026-05-24,Udemy Technical Course,1114.74,Expense,Education,Cash,Udemy,,Work commute
+TXN-00247,2026-05-21,DMRC Metro Smart Card Recharge,585.61,Expense,Travel,UPI,Delhi Metro,,Personal spend
+TXN-00248,2026-05-22,Croma Electronics Accessories,1287.77,Expense,Shopping,Cash,Croma,,Personal spend
+TXN-00249,2026-05-11,Swiggy Food Delivery,508.48,Expense,Food,UPI,Swiggy,,Monthly recurring
+TXN-00250,2026-05-21,Indian Oil Petrol Refill,1495.12,Expense,Travel,Cash,Indian Oil,,Verified receipt
+TXN-00251,2026-05-17,Nykaa Personal Care,674.39,Expense,Shopping,Net Banking,Nykaa,,Work commute
+TXN-00252,2026-05-26,BESCOM Electricity Bill Payment,2343.03,Expense,Bills,Cash,BESCOM,,Weekend order
+TXN-00253,2026-06-01,Monthly Salary Credit - TechCorp India,78000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00254,2026-06-14,Freelance Analytics Consulting Payout,18500,Income,Freelance,Net Banking,Client Retainer,,Analytics deliverable
+TXN-00255,2026-06-15,DMRC Metro Smart Card Recharge,555.24,Expense,Travel,Debit Card,Delhi Metro,,Verified receipt
+TXN-00256,2026-06-14,Water Bill Payment,582.66,Expense,Bills,Credit Card,BWSSB,,Personal spend
+TXN-00257,2026-06-12,Myntra Apparel Purchase,2797.86,Expense,Shopping,Cash,Myntra,,Personal spend
+TXN-00258,2026-06-27,Swiggy Food Delivery,226.1,Expense,Food,Debit Card,Swiggy,,
+TXN-00259,2026-06-18,Flipkart Marketplace Purchase,567.01,Expense,Shopping,Net Banking,Flipkart,,Work commute
+TXN-00260,2026-06-14,Amazon India Order,1634.55,Expense,Shopping,Cash,Amazon,,Personal spend
+TXN-00261,2026-06-20,BigBasket Weekly Groceries,1196.79,Expense,Food,UPI,BigBasket,,Work commute
+TXN-00262,2026-06-05,Spotify Premium Plan,158.4,Expense,Entertainment,UPI,Spotify,,
+TXN-00263,2026-06-12,Nykaa Personal Care,476.37,Expense,Shopping,Credit Card,Nykaa,,Work commute
+TXN-00264,2026-06-28,DMRC Metro Smart Card Recharge,424.39,Expense,Travel,Net Banking,Delhi Metro,,Work commute
+TXN-00265,2026-06-20,Apollo Pharmacy Medicines,1364.19,Expense,Healthcare,Cash,Apollo Pharmacy,,Verified receipt
+TXN-00266,2026-06-09,Zomato Dinner Order,687.84,Expense,Food,Credit Card,Zomato,,Verified receipt
+TXN-00267,2026-06-06,Amazon India Order,3364.04,Expense,Shopping,Net Banking,Amazon,,Weekend order
+TXN-00268,2026-06-05,Amazon India Order,2932.25,Expense,Shopping,UPI,Amazon,,
+TXN-00269,2026-06-13,Spotify Premium Plan,144.19,Expense,Entertainment,Credit Card,Spotify,,Monthly recurring
+TXN-00270,2026-06-24,Myntra Apparel Purchase,1412.97,Expense,Shopping,Net Banking,Myntra,,Work commute
+TXN-00271,2026-06-05,Swiggy Food Delivery,265.0,Expense,Food,Net Banking,Swiggy,,
+TXN-00272,2026-06-15,BigBasket Weekly Groceries,1808.39,Expense,Food,Debit Card,BigBasket,,Work commute
+TXN-00273,2026-06-09,Water Bill Payment,397.6,Expense,Bills,Net Banking,BWSSB,,
+TXN-00274,2026-06-04,Croma Electronics Accessories,1918.97,Expense,Shopping,Cash,Croma,,Work commute
+TXN-00275,2026-06-22,PVR IMAX Tickets & Popcorn,717.48,Expense,Entertainment,UPI,PVR Cinemas,,Personal spend
+TXN-00276,2026-06-01,Udemy Technical Course,622.76,Expense,Education,UPI,Udemy,,Monthly recurring
+TXN-00277,2026-06-11,Rapido Bike Taxi,58.8,Expense,Travel,Debit Card,Rapido,,Weekend order
+TXN-00278,2026-06-05,Jio Mobile & Fiber Recharge,751.08,Expense,Bills,Cash,Jio,,Monthly recurring
+TXN-00279,2026-06-27,PVR IMAX Tickets & Popcorn,994.4,Expense,Entertainment,Credit Card,PVR Cinemas,,
+TXN-00280,2026-06-14,Amazon India Order,512.78,Expense,Shopping,UPI,Amazon,,Verified receipt
+TXN-00281,2026-06-19,Medical Store First Aid,348.17,Expense,Healthcare,Cash,City Medical Store,,Personal spend
+TXN-00282,2026-06-13,Uber Cab Ride,127.51,Expense,Travel,Credit Card,Uber,,Monthly recurring
+TXN-00283,2026-06-27,College Exam & Semester Fee,3661.95,Expense,Education,Credit Card,IIT Portal,,
+TXN-00284,2026-06-08,BESCOM Electricity Bill Payment,1890.65,Expense,Bills,Debit Card,BESCOM,,Work commute
+TXN-00285,2026-06-28,Blinkit Express Grocery,288.93,Expense,Food,Credit Card,Blinkit,,Monthly recurring
+TXN-00286,2026-06-03,Flipkart Marketplace Purchase,1828.86,Expense,Shopping,UPI,Flipkart,,Work commute
+TXN-00287,2026-06-29,Spotify Premium Plan,165.57,Expense,Entertainment,Credit Card,Spotify,,Weekend order
+TXN-00288,2026-06-04,Zomato Dinner Order,309.58,Expense,Food,UPI,Zomato,,Monthly recurring
+TXN-00289,2026-06-25,Coursera Certification Fee,2790.32,Expense,Education,UPI,Coursera,,Monthly recurring
+TXN-00290,2026-06-25,BookMyShow Movie Tickets,718.24,Expense,Entertainment,Net Banking,BookMyShow,,Personal spend
+TXN-00291,2026-06-28,Thyrocare Preventive Health Check,2162.24,Expense,Healthcare,Credit Card,Thyrocare,,Monthly recurring
+TXN-00292,2026-06-16,BESCOM Electricity Bill Payment,1901.75,Expense,Bills,Credit Card,BESCOM,,Verified receipt
+TXN-00293,2026-06-12,Apollo Pharmacy Medicines,853.88,Expense,Healthcare,Credit Card,Apollo Pharmacy,,Personal spend
+TXN-00294,2026-06-02,BESCOM Electricity Bill Payment,1776.85,Expense,Bills,Credit Card,BESCOM,,
+TXN-00295,2026-06-18,Amazon Order Return Refund,1250.0,Refund,Shopping,UPI,Amazon,TXN-00285,Returned damaged item
+TXN-00296,2026-07-01,Monthly Salary Credit - TechCorp India,84000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00297,2026-07-20,DMart Household & Provisions,2090.9,Expense,Food,Debit Card,DMart,,Work commute
+TXN-00298,2026-07-15,Apollo Pharmacy Medicines,1339.95,Expense,Healthcare,Net Banking,Apollo Pharmacy,,Weekend order
+TXN-00299,2026-07-20,Rapido Bike Taxi,99.7,Expense,Travel,UPI,Rapido,,
+TXN-00300,2026-07-26,BESCOM Electricity Bill Payment,2678.52,Expense,Bills,Credit Card,BESCOM,,Weekend order
+TXN-00301,2026-07-21,DMart Household & Provisions,1338.26,Expense,Food,UPI,DMart,,Weekend order
+TXN-00302,2026-07-17,Water Bill Payment,508.19,Expense,Bills,UPI,BWSSB,,Verified receipt
+TXN-00303,2026-07-13,Myntra Apparel Purchase,1598.7,Expense,Shopping,Credit Card,Myntra,,Weekend order
+TXN-00304,2026-07-26,Udemy Technical Course,985.25,Expense,Education,Credit Card,Udemy,,
+TXN-00305,2026-07-18,Amazon India Order,2722.57,Expense,Shopping,Credit Card,Amazon,,Verified receipt
+TXN-00306,2026-07-11,Coursera Certification Fee,1637.63,Expense,Education,Cash,Coursera,,Monthly recurring
+TXN-00307,2026-07-31,Myntra Apparel Purchase,2142.98,Expense,Shopping,Cash,Myntra,,Personal spend
+TXN-00308,2026-07-23,DMart Household & Provisions,3060.5,Expense,Food,Credit Card,DMart,,Work commute
+TXN-00309,2026-07-27,Myntra Apparel Purchase,980.27,Expense,Shopping,Cash,Myntra,,Weekend order
+TXN-00310,2026-07-21,Netflix Monthly Subscription,599.57,Expense,Entertainment,Net Banking,Netflix,,Verified receipt
+TXN-00311,2026-07-10,BigBasket Weekly Groceries,965.46,Expense,Food,UPI,BigBasket,,Verified receipt
+TXN-00312,2026-07-08,Spotify Premium Plan,179.0,Expense,Entertainment,UPI,Spotify,,
+TXN-00313,2026-07-17,Uber Cab Ride,397.51,Expense,Travel,Cash,Uber,,Work commute
+TXN-00314,2026-07-11,Haldiram Snacks & Sweets,625.61,Expense,Food,Net Banking,Haldiram,,Monthly recurring
+TXN-00315,2026-07-05,College Exam & Semester Fee,2238.07,Expense,Education,Cash,IIT Portal,,Work commute
+TXN-00316,2026-07-15,Haldiram Snacks & Sweets,259.22,Expense,Food,Credit Card,Haldiram,,Weekend order
+TXN-00317,2026-07-20,DMRC Metro Smart Card Recharge,313.97,Expense,Travel,Cash,Delhi Metro,,Personal spend
+TXN-00318,2026-07-08,Indian Oil Petrol Refill,1026.1,Expense,Travel,Debit Card,Indian Oil,,Monthly recurring
+TXN-00319,2026-07-15,Nykaa Personal Care,857.85,Expense,Shopping,Credit Card,Nykaa,,Personal spend
+TXN-00320,2026-07-14,PVR IMAX Tickets & Popcorn,1224.03,Expense,Entertainment,UPI,PVR Cinemas,,Work commute
+TXN-00321,2026-07-09,Starbucks Coffee,304.09,Expense,Food,Debit Card,Starbucks,,Verified receipt
+TXN-00322,2026-07-23,Apollo Pharmacy Medicines,1263.53,Expense,Healthcare,UPI,Apollo Pharmacy,,Verified receipt
+TXN-00323,2026-07-06,Starbucks Coffee,363.65,Expense,Food,Net Banking,Starbucks,,Monthly recurring
+TXN-00324,2026-07-31,BESCOM Electricity Bill Payment,2697.86,Expense,Bills,Debit Card,BESCOM,,Verified receipt
+TXN-00325,2026-07-02,Blinkit Express Grocery,330.3,Expense,Food,Credit Card,Blinkit,,Monthly recurring
+TXN-00326,2026-07-12,Amazon India Order,1202.2,Expense,Shopping,Credit Card,Amazon,,
+TXN-00327,2026-07-05,Flipkart Marketplace Purchase,506.29,Expense,Shopping,Debit Card,Flipkart,,Weekend order
+TXN-00328,2026-07-23,Starbucks Coffee,416.66,Expense,Food,Net Banking,Starbucks,,
+TXN-00329,2026-07-09,Swiggy Food Delivery,296.45,Expense,Food,UPI,Swiggy,,Work commute
+TXN-00330,2026-07-04,College Exam & Semester Fee,3895.67,Expense,Education,UPI,IIT Portal,,Verified receipt
+TXN-00331,2026-07-08,Swiggy Food Delivery,406.71,Expense,Food,Net Banking,Swiggy,,Personal spend
+TXN-00332,2026-07-27,Swiggy Food Delivery,668.78,Expense,Food,Net Banking,Swiggy,,Work commute
+TXN-00333,2026-07-17,Haldiram Snacks & Sweets,493.02,Expense,Food,Cash,Haldiram,,Monthly recurring
+TXN-00334,2026-07-01,DMRC Metro Smart Card Recharge,445.92,Expense,Travel,UPI,Delhi Metro,,Work commute
+TXN-00335,2026-07-22,Jio Mobile & Fiber Recharge,866.29,Expense,Bills,Net Banking,Jio,,Verified receipt
+TXN-00336,2026-07-18,DMart Household & Provisions,2091.49,Expense,Food,Net Banking,DMart,,Work commute
+TXN-00337,2026-08-01,Monthly Salary Credit - TechCorp India,84000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00338,2026-08-14,Freelance Analytics Consulting Payout,12500,Income,Freelance,Net Banking,Client Retainer,,Analytics deliverable
+TXN-00339,2026-08-02,Croma Electronics Accessories,3188.05,Expense,Shopping,Credit Card,Croma,,Verified receipt
+TXN-00340,2026-08-26,BigBasket Weekly Groceries,768.23,Expense,Food,UPI,BigBasket,,Weekend order
+TXN-00341,2026-08-19,Starbucks Coffee,488.5,Expense,Food,Credit Card,Starbucks,,Monthly recurring
+TXN-00342,2026-08-18,BigBasket Weekly Groceries,1242.46,Expense,Food,Cash,BigBasket,,Monthly recurring
+TXN-00343,2026-08-21,Water Bill Payment,385.62,Expense,Bills,UPI,BWSSB,,
+TXN-00344,2026-08-10,BESCOM Electricity Bill Payment,1492.7,Expense,Bills,UPI,BESCOM,,
+TXN-00345,2026-08-17,Myntra Apparel Purchase,1575.49,Expense,Shopping,Net Banking,Myntra,,Personal spend
+TXN-00346,2026-08-25,Uber Cab Ride,352.88,Expense,Travel,Credit Card,Uber,,Verified receipt
+TXN-00347,2026-08-21,Starbucks Coffee,379.62,Expense,Food,UPI,Starbucks,,Verified receipt
+TXN-00348,2026-08-24,Water Bill Payment,478.31,Expense,Bills,Debit Card,BWSSB,,Verified receipt
+TXN-00349,2026-08-23,Blinkit Express Grocery,378.81,Expense,Food,Net Banking,Blinkit,,Verified receipt
+TXN-00350,2026-08-14,Haldiram Snacks & Sweets,274.73,Expense,Food,Net Banking,Haldiram,,Monthly recurring
+TXN-00351,2026-08-11,Amazon Prime Membership,299.0,Expense,Entertainment,Credit Card,Prime Video,,Weekend order
+TXN-00352,2026-08-15,Rapido Bike Taxi,114.3,Expense,Travel,Debit Card,Rapido,,Monthly recurring
+TXN-00353,2026-08-15,Airtel Postpaid Bill,515.94,Expense,Bills,Credit Card,Airtel,,Work commute
+TXN-00354,2026-08-21,Airtel Postpaid Bill,891.01,Expense,Bills,UPI,Airtel,,
+TXN-00355,2026-08-17,Myntra Apparel Purchase,2462.21,Expense,Shopping,Cash,Myntra,,Monthly recurring
+TXN-00356,2026-08-28,Zomato Dinner Order,623.15,Expense,Food,Debit Card,Zomato,,
+TXN-00357,2026-08-08,Swiggy Food Delivery,600.4,Expense,Food,Credit Card,Swiggy,,Verified receipt
+TXN-00358,2026-08-02,Nykaa Personal Care,1015.6,Expense,Shopping,Cash,Nykaa,,Personal spend
+TXN-00359,2026-08-15,Myntra Apparel Purchase,2378.55,Expense,Shopping,Net Banking,Myntra,,Monthly recurring
+TXN-00360,2026-08-13,Amazon Prime Membership,299.0,Expense,Entertainment,Credit Card,Prime Video,,Monthly recurring
+TXN-00361,2026-08-24,Swiggy Food Delivery,280.47,Expense,Food,Net Banking,Swiggy,,Personal spend
+TXN-00362,2026-08-09,Apollo Pharmacy Medicines,1177.71,Expense,Healthcare,Cash,Apollo Pharmacy,,Personal spend
+TXN-00363,2026-08-10,Indian Oil Petrol Refill,1679.77,Expense,Travel,Debit Card,Indian Oil,,Monthly recurring
+TXN-00364,2026-08-28,Zomato Dinner Order,260.36,Expense,Food,UPI,Zomato,,Weekend order
+TXN-00365,2026-08-26,BESCOM Electricity Bill Payment,2309.28,Expense,Bills,Credit Card,BESCOM,,Weekend order
+TXN-00366,2026-08-18,Amazon India Order,2266.27,Expense,Shopping,Credit Card,Amazon,,Monthly recurring
+TXN-00367,2026-08-12,Starbucks Coffee,427.36,Expense,Food,UPI,Starbucks,,Monthly recurring
+TXN-00368,2026-08-26,Zomato Dinner Order,545.93,Expense,Food,Credit Card,Zomato,,Work commute
+TXN-00369,2026-08-15,Thyrocare Preventive Health Check,1944.56,Expense,Healthcare,Net Banking,Thyrocare,,Monthly recurring
+TXN-00370,2026-08-03,Udemy Technical Course,711.9,Expense,Education,Cash,Udemy,,Weekend order
+TXN-00371,2026-08-14,Indane LPG Cylinder Booking,926.92,Expense,Bills,Net Banking,Indane Gas,,
+TXN-00372,2026-08-21,BigBasket Weekly Groceries,779.79,Expense,Food,Debit Card,BigBasket,,Weekend order
+TXN-00373,2026-08-05,Amazon Prime Membership,299.0,Expense,Entertainment,Net Banking,Prime Video,,Weekend order
+TXN-00374,2026-08-25,Tata 1mg Prescription Order,1634.12,Expense,Healthcare,Debit Card,Tata 1mg,,Work commute
+TXN-00375,2026-08-04,Starbucks Coffee,429.89,Expense,Food,Credit Card,Starbucks,,Monthly recurring
+TXN-00376,2026-08-30,BigBasket Weekly Groceries,1891.33,Expense,Food,Credit Card,BigBasket,,Work commute
+TXN-00377,2026-08-09,Uber Cab Ride,190.67,Expense,Travel,Net Banking,Uber,,Verified receipt
+TXN-00378,2026-08-10,Haldiram Snacks & Sweets,510.35,Expense,Food,UPI,Haldiram,,Work commute
+TXN-00379,2026-08-18,Amazon Order Return Refund,1250.0,Refund,Shopping,UPI,Amazon,TXN-00369,Returned damaged item
+TXN-00380,2026-09-01,Monthly Salary Credit - TechCorp India,84000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00381,2026-09-19,DMart Household & Provisions,1296.94,Expense,Food,Cash,DMart,,Work commute
+TXN-00382,2026-09-27,Crossword Technical Books,1183.82,Expense,Education,UPI,Crossword,,
+TXN-00383,2026-09-21,Swiggy Food Delivery,596.35,Expense,Food,Credit Card,Swiggy,,Weekend order
+TXN-00384,2026-09-14,Indian Oil Petrol Refill,1550.78,Expense,Travel,UPI,Indian Oil,,Personal spend
+TXN-00385,2026-09-21,Amazon Prime Membership,299.0,Expense,Entertainment,Debit Card,Prime Video,,Monthly recurring
+TXN-00386,2026-09-15,Myntra Apparel Purchase,859.61,Expense,Shopping,UPI,Myntra,,Monthly recurring
+TXN-00387,2026-09-16,Water Bill Payment,487.2,Expense,Bills,Credit Card,BWSSB,,Work commute
+TXN-00388,2026-09-28,BigBasket Weekly Groceries,1907.14,Expense,Food,Cash,BigBasket,,Verified receipt
+TXN-00389,2026-09-25,Flipkart Marketplace Purchase,1436.88,Expense,Shopping,Net Banking,Flipkart,,
+TXN-00390,2026-09-15,Flipkart Marketplace Purchase,742.18,Expense,Shopping,Debit Card,Flipkart,,Monthly recurring
+TXN-00391,2026-09-02,Swiggy Food Delivery,336.71,Expense,Food,Debit Card,Swiggy,,Work commute
+TXN-00392,2026-09-28,Jio Mobile & Fiber Recharge,959.92,Expense,Bills,Credit Card,Jio,,Work commute
+TXN-00393,2026-09-25,Flipkart Marketplace Purchase,845.32,Expense,Shopping,Net Banking,Flipkart,,Personal spend
+TXN-00394,2026-09-16,Amazon Prime Membership,299.0,Expense,Entertainment,Debit Card,Prime Video,,Work commute
+TXN-00395,2026-09-07,Jio Mobile & Fiber Recharge,832.34,Expense,Bills,UPI,Jio,,
+TXN-00396,2026-09-20,DMRC Metro Smart Card Recharge,552.94,Expense,Travel,Cash,Delhi Metro,,Weekend order
+TXN-00397,2026-09-18,Airtel Postpaid Bill,502.27,Expense,Bills,UPI,Airtel,,Personal spend
+TXN-00398,2026-09-24,BigBasket Weekly Groceries,1290.11,Expense,Food,Debit Card,BigBasket,,Verified receipt
+TXN-00399,2026-09-02,Blinkit Express Grocery,413.74,Expense,Food,UPI,Blinkit,,Verified receipt
+TXN-00400,2026-09-03,Thyrocare Preventive Health Check,1401.64,Expense,Healthcare,Debit Card,Thyrocare,,Work commute
+TXN-00401,2026-09-22,Indian Oil Petrol Refill,1538.77,Expense,Travel,UPI,Indian Oil,,
+TXN-00402,2026-09-26,Myntra Apparel Purchase,2870.92,Expense,Shopping,Net Banking,Myntra,,Verified receipt
+TXN-00403,2026-09-20,Zomato Dinner Order,556.2,Expense,Food,Net Banking,Zomato,,
+TXN-00404,2026-09-05,Swiggy Food Delivery,565.34,Expense,Food,Debit Card,Swiggy,,Work commute
+TXN-00405,2026-09-20,Jio Mobile & Fiber Recharge,956.25,Expense,Bills,UPI,Jio,,Verified receipt
+TXN-00406,2026-09-06,Crossword Technical Books,721.87,Expense,Education,Net Banking,Crossword,,Weekend order
+TXN-00407,2026-09-11,Indian Oil Petrol Refill,1362.44,Expense,Travel,Net Banking,Indian Oil,,Work commute
+TXN-00408,2026-09-10,PVR IMAX Tickets & Popcorn,845.67,Expense,Entertainment,UPI,PVR Cinemas,,Verified receipt
+TXN-00409,2026-09-14,Amazon India Order,2405.4,Expense,Shopping,Cash,Amazon,,Weekend order
+TXN-00410,2026-09-16,DMart Household & Provisions,1547.44,Expense,Food,Cash,DMart,,Work commute
+TXN-00411,2026-09-24,Tata 1mg Prescription Order,389.84,Expense,Healthcare,Debit Card,Tata 1mg,,Monthly recurring
+TXN-00412,2026-09-25,PVR IMAX Tickets & Popcorn,1127.7,Expense,Entertainment,UPI,PVR Cinemas,,Weekend order
+TXN-00413,2026-09-19,Uber Cab Ride,461.35,Expense,Travel,UPI,Uber,,Monthly recurring
+TXN-00414,2026-09-11,Blinkit Express Grocery,341.01,Expense,Food,Debit Card,Blinkit,,Weekend order
+TXN-00415,2026-09-17,DMRC Metro Smart Card Recharge,509.99,Expense,Travel,Debit Card,Delhi Metro,,Weekend order
+TXN-00416,2026-09-05,Haldiram Snacks & Sweets,468.22,Expense,Food,Net Banking,Haldiram,,Verified receipt
+TXN-00417,2026-09-13,Indane LPG Cylinder Booking,881.38,Expense,Bills,UPI,Indane Gas,,Personal spend
+TXN-00418,2026-09-18,Amazon Prime Membership,299.0,Expense,Entertainment,Cash,Prime Video,,Weekend order
+TXN-00419,2026-09-16,Indian Oil Petrol Refill,826.85,Expense,Travel,UPI,Indian Oil,,Verified receipt
+TXN-00420,2026-09-08,Thyrocare Preventive Health Check,2123.87,Expense,Healthcare,Credit Card,Thyrocare,,Verified receipt
+TXN-00421,2026-10-01,Monthly Salary Credit - TechCorp India,84000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00422,2026-10-14,Freelance Analytics Consulting Payout,18500,Income,Freelance,Net Banking,Client Retainer,,Analytics deliverable
+TXN-00423,2026-10-23,IRCTC Train Ticket Booking,1403.56,Expense,Travel,Debit Card,IRCTC,,Verified receipt
+TXN-00424,2026-10-10,Thyrocare Preventive Health Check,1057.56,Expense,Healthcare,Cash,Thyrocare,,Work commute
+TXN-00425,2026-10-27,Croma Electronics Accessories,2141.83,Expense,Shopping,UPI,Croma,,Verified receipt
+TXN-00426,2026-10-31,BigBasket Weekly Groceries,1899.75,Expense,Food,Credit Card,BigBasket,,Personal spend
+TXN-00427,2026-10-16,IRCTC Train Ticket Booking,867.27,Expense,Travel,Net Banking,IRCTC,,Verified receipt
+TXN-00428,2026-10-05,Thyrocare Preventive Health Check,1041.1,Expense,Healthcare,Cash,Thyrocare,,Work commute
+TXN-00429,2026-10-02,Ola Auto & Cab,290.95,Expense,Travel,Net Banking,Ola,,Monthly recurring
+TXN-00430,2026-10-04,Uber Cab Ride,268.79,Expense,Travel,Cash,Uber,,Personal spend
+TXN-00431,2026-10-25,Haldiram Snacks & Sweets,300.49,Expense,Food,Net Banking,Haldiram,,Monthly recurring
+TXN-00432,2026-10-16,Water Bill Payment,554.19,Expense,Bills,Credit Card,BWSSB,,Verified receipt
+TXN-00433,2026-10-02,IRCTC Train Ticket Booking,2220.48,Expense,Travel,UPI,IRCTC,,Weekend order
+TXN-00434,2026-10-18,Tata 1mg Prescription Order,1324.61,Expense,Healthcare,UPI,Tata 1mg,,Monthly recurring
+TXN-00435,2026-10-30,Jio Mobile & Fiber Recharge,966.85,Expense,Bills,Debit Card,Jio,,Personal spend
+TXN-00436,2026-10-31,Haldiram Snacks & Sweets,623.81,Expense,Food,Credit Card,Haldiram,,
+TXN-00437,2026-10-19,BigBasket Weekly Groceries,1704.87,Expense,Food,Credit Card,BigBasket,,Verified receipt
+TXN-00438,2026-10-17,Indane LPG Cylinder Booking,899.39,Expense,Bills,UPI,Indane Gas,,Work commute
+TXN-00439,2026-10-07,Airtel Postpaid Bill,822.53,Expense,Bills,Credit Card,Airtel,,Monthly recurring
+TXN-00440,2026-10-23,Airtel Postpaid Bill,573.48,Expense,Bills,Cash,Airtel,,Verified receipt
+TXN-00441,2026-10-22,Indian Oil Petrol Refill,1787.38,Expense,Travel,UPI,Indian Oil,,Work commute
+TXN-00442,2026-10-17,Croma Electronics Accessories,2079.86,Expense,Shopping,Debit Card,Croma,,Weekend order
+TXN-00443,2026-10-05,Zomato Dinner Order,534.67,Expense,Food,UPI,Zomato,,
+TXN-00444,2026-10-08,DMRC Metro Smart Card Recharge,378.69,Expense,Travel,Credit Card,Delhi Metro,,Verified receipt
+TXN-00445,2026-10-24,Indian Oil Petrol Refill,1473.89,Expense,Travel,Credit Card,Indian Oil,,Weekend order
+TXN-00446,2026-10-02,Flipkart Marketplace Purchase,2269.47,Expense,Shopping,Debit Card,Flipkart,,Verified receipt
+TXN-00447,2026-10-22,Blinkit Express Grocery,381.21,Expense,Food,Cash,Blinkit,,Verified receipt
+TXN-00448,2026-10-30,Haldiram Snacks & Sweets,653.88,Expense,Food,Credit Card,Haldiram,,Work commute
+TXN-00449,2026-10-31,Ola Auto & Cab,130.07,Expense,Travel,UPI,Ola,,Personal spend
+TXN-00450,2026-10-14,Crossword Technical Books,990.69,Expense,Education,Debit Card,Crossword,,Work commute
+TXN-00451,2026-10-22,Ola Auto & Cab,316.42,Expense,Travel,UPI,Ola,,Work commute
+TXN-00452,2026-10-23,Indane LPG Cylinder Booking,886.18,Expense,Bills,Net Banking,Indane Gas,,
+TXN-00453,2026-10-18,Starbucks Coffee,533.78,Expense,Food,UPI,Starbucks,,Work commute
+TXN-00454,2026-10-06,Spotify Premium Plan,138.69,Expense,Entertainment,Net Banking,Spotify,,Personal spend
+TXN-00455,2026-10-07,Haldiram Snacks & Sweets,555.44,Expense,Food,Debit Card,Haldiram,,
+TXN-00456,2026-10-26,BookMyShow Movie Tickets,413.38,Expense,Entertainment,UPI,BookMyShow,,Work commute
+TXN-00457,2026-10-19,Water Bill Payment,340.79,Expense,Bills,Debit Card,BWSSB,,Weekend order
+TXN-00458,2026-10-01,IRCTC Train Ticket Booking,1222.1,Expense,Travel,UPI,IRCTC,,Weekend order
+TXN-00459,2026-10-03,Indian Oil Petrol Refill,576.99,Expense,Travel,Credit Card,Indian Oil,,Weekend order
+TXN-00460,2026-10-02,DMart Household & Provisions,3052.81,Expense,Food,UPI,DMart,,Personal spend
+TXN-00461,2026-10-14,BigBasket Weekly Groceries,964.97,Expense,Food,UPI,BigBasket,,Weekend order
+TXN-00462,2026-10-29,Airtel Postpaid Bill,651.99,Expense,Bills,Debit Card,Airtel,,Personal spend
+TXN-00463,2026-10-18,Amazon Order Return Refund,1250.0,Refund,Shopping,UPI,Amazon,TXN-00453,Returned damaged item
+TXN-00464,2026-11-01,Monthly Salary Credit - TechCorp India,84000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00465,2026-11-22,Haldiram Snacks & Sweets,624.8,Expense,Food,UPI,Haldiram,,Weekend order
+TXN-00466,2026-11-06,Amazon India Order,3776.04,Expense,Shopping,Debit Card,Amazon,,Work commute
+TXN-00467,2026-11-08,Haldiram Snacks & Sweets,607.32,Expense,Food,UPI,Haldiram,,Verified receipt
+TXN-00468,2026-11-14,Indane LPG Cylinder Booking,903.19,Expense,Bills,UPI,Indane Gas,,Monthly recurring
+TXN-00469,2026-11-05,Airtel Postpaid Bill,609.26,Expense,Bills,Cash,Airtel,,
+TXN-00470,2026-11-22,Starbucks Coffee,403.19,Expense,Food,UPI,Starbucks,,Monthly recurring
+TXN-00471,2026-11-04,Uber Cab Ride,333.82,Expense,Travel,Debit Card,Uber,,Work commute
+TXN-00472,2026-11-24,Zomato Dinner Order,240.08,Expense,Food,Debit Card,Zomato,,Monthly recurring
+TXN-00473,2026-11-25,Spotify Premium Plan,170.82,Expense,Entertainment,UPI,Spotify,,Monthly recurring
+TXN-00474,2026-11-08,Amazon Prime Membership,299.0,Expense,Entertainment,Cash,Prime Video,,Work commute
+TXN-00475,2026-11-20,Nykaa Personal Care,1199.79,Expense,Shopping,Credit Card,Nykaa,,Monthly recurring
+TXN-00476,2026-11-22,Ola Auto & Cab,246.38,Expense,Travel,Debit Card,Ola,,Verified receipt
+TXN-00477,2026-11-18,Uber Cab Ride,461.47,Expense,Travel,Cash,Uber,,Monthly recurring
+TXN-00478,2026-11-16,Indane LPG Cylinder Booking,854.69,Expense,Bills,Credit Card,Indane Gas,,Weekend order
+TXN-00479,2026-11-11,Nykaa Personal Care,1115.94,Expense,Shopping,Debit Card,Nykaa,,Monthly recurring
+TXN-00480,2026-11-06,DMRC Metro Smart Card Recharge,501.77,Expense,Travel,Debit Card,Delhi Metro,,Monthly recurring
+TXN-00481,2026-11-28,Rapido Bike Taxi,126.37,Expense,Travel,Debit Card,Rapido,,
+TXN-00482,2026-11-14,Medical Store First Aid,423.07,Expense,Healthcare,UPI,City Medical Store,,Personal spend
+TXN-00483,2026-11-07,Rapido Bike Taxi,82.98,Expense,Travel,UPI,Rapido,,Personal spend
+TXN-00484,2026-11-18,Amazon India Order,2877.36,Expense,Shopping,UPI,Amazon,,
+TXN-00485,2026-11-22,DMRC Metro Smart Card Recharge,441.99,Expense,Travel,UPI,Delhi Metro,,
+TXN-00486,2026-11-24,Indian Oil Petrol Refill,1641.47,Expense,Travel,UPI,Indian Oil,,Personal spend
+TXN-00487,2026-11-10,Rapido Bike Taxi,155.06,Expense,Travel,UPI,Rapido,,Monthly recurring
+TXN-00488,2026-11-04,IRCTC Train Ticket Booking,1906.41,Expense,Travel,Debit Card,IRCTC,,Monthly recurring
+TXN-00489,2026-11-13,Coursera Certification Fee,3055.63,Expense,Education,Net Banking,Coursera,,Verified receipt
+TXN-00490,2026-11-15,DMRC Metro Smart Card Recharge,413.46,Expense,Travel,Credit Card,Delhi Metro,,Verified receipt
+TXN-00491,2026-11-17,Rapido Bike Taxi,146.52,Expense,Travel,Debit Card,Rapido,,
+TXN-00492,2026-11-30,Airtel Postpaid Bill,580.25,Expense,Bills,Credit Card,Airtel,,Personal spend
+TXN-00493,2026-11-28,DMart Household & Provisions,1447.87,Expense,Food,UPI,DMart,,
+TXN-00494,2026-11-30,Indian Oil Petrol Refill,1492.85,Expense,Travel,Cash,Indian Oil,,Personal spend
+TXN-00495,2026-11-07,Ola Auto & Cab,188.96,Expense,Travel,Debit Card,Ola,,Work commute
+TXN-00496,2026-11-18,DMRC Metro Smart Card Recharge,461.84,Expense,Travel,Cash,Delhi Metro,,Verified receipt
+TXN-00497,2026-11-24,DMRC Metro Smart Card Recharge,456.68,Expense,Travel,Debit Card,Delhi Metro,,Personal spend
+TXN-00498,2026-11-26,Haldiram Snacks & Sweets,394.96,Expense,Food,UPI,Haldiram,,Weekend order
+TXN-00499,2026-11-06,BookMyShow Movie Tickets,930.14,Expense,Entertainment,Net Banking,BookMyShow,,Weekend order
+TXN-00500,2026-11-02,DMart Household & Provisions,2837.9,Expense,Food,UPI,DMart,,Weekend order
+TXN-00501,2026-11-01,Starbucks Coffee,401.35,Expense,Food,Cash,Starbucks,,Monthly recurring
+TXN-00502,2026-11-05,Haldiram Snacks & Sweets,244.02,Expense,Food,Net Banking,Haldiram,,Personal spend
+TXN-00503,2026-11-20,Amazon India Order,2586.39,Expense,Shopping,Net Banking,Amazon,,Personal spend
+TXN-00504,2026-11-01,Netflix Monthly Subscription,578.83,Expense,Entertainment,Debit Card,Netflix,,
+TXN-00505,2026-12-01,Monthly Salary Credit - TechCorp India,84000,Income,Salary,Net Banking,TechCorp Payroll,,Primary monthly income
+TXN-00506,2026-12-14,Freelance Analytics Consulting Payout,12500,Income,Freelance,Net Banking,Client Retainer,,Analytics deliverable
+TXN-00507,2026-12-18,Amazon Prime Membership,299.0,Expense,Entertainment,UPI,Prime Video,,Work commute
+TXN-00508,2026-12-04,Jio Mobile & Fiber Recharge,966.22,Expense,Bills,Net Banking,Jio,,Monthly recurring
+TXN-00509,2026-12-20,Ola Auto & Cab,247.94,Expense,Travel,Credit Card,Ola,,Verified receipt
+TXN-00510,2026-12-12,Amazon India Order,3663.65,Expense,Shopping,Debit Card,Amazon,,Work commute
+TXN-00511,2026-12-08,IRCTC Train Ticket Booking,1034.95,Expense,Travel,UPI,IRCTC,,Weekend order
+TXN-00512,2026-12-13,Swiggy Food Delivery,384.8,Expense,Food,Net Banking,Swiggy,,Personal spend
+TXN-00513,2026-12-01,Haldiram Snacks & Sweets,549.25,Expense,Food,UPI,Haldiram,,Personal spend
+TXN-00514,2026-12-19,Airtel Postpaid Bill,889.93,Expense,Bills,UPI,Airtel,,Work commute
+TXN-00515,2026-12-07,Zomato Dinner Order,822.87,Expense,Food,Cash,Zomato,,Work commute
+TXN-00516,2026-12-02,Airtel Postpaid Bill,868.66,Expense,Bills,Cash,Airtel,,Verified receipt
+TXN-00517,2026-12-22,PVR IMAX Tickets & Popcorn,505.33,Expense,Entertainment,Credit Card,PVR Cinemas,,
+TXN-00518,2026-12-05,Indian Oil Petrol Refill,1778.83,Expense,Travel,Cash,Indian Oil,,Personal spend
+TXN-00519,2026-12-06,BigBasket Weekly Groceries,1636.93,Expense,Food,Net Banking,BigBasket,,Personal spend
+TXN-00520,2026-12-13,Amazon Prime Membership,299.0,Expense,Entertainment,UPI,Prime Video,,Weekend order
+TXN-00521,2026-12-24,DMart Household & Provisions,3142.23,Expense,Food,UPI,DMart,,
+TXN-00522,2026-12-27,Jio Mobile & Fiber Recharge,629.41,Expense,Bills,Net Banking,Jio,,Work commute
+TXN-00523,2026-12-25,College Exam & Semester Fee,2681.22,Expense,Education,Cash,IIT Portal,,Verified receipt
+TXN-00524,2026-12-08,Water Bill Payment,448.09,Expense,Bills,Debit Card,BWSSB,,Personal spend
+TXN-00525,2026-12-19,Haldiram Snacks & Sweets,530.7,Expense,Food,UPI,Haldiram,,Work commute
+TXN-00526,2026-12-23,Ola Auto & Cab,112.05,Expense,Travel,Credit Card,Ola,,Monthly recurring
+TXN-00527,2026-12-24,Flipkart Marketplace Purchase,1490.33,Expense,Shopping,Credit Card,Flipkart,,
+TXN-00528,2026-12-31,Swiggy Food Delivery,346.46,Expense,Food,Credit Card,Swiggy,,Verified receipt
+TXN-00529,2026-12-03,Zomato Dinner Order,337.43,Expense,Food,Debit Card,Zomato,,Work commute
+TXN-00530,2026-12-04,Medical Store First Aid,162.87,Expense,Healthcare,Credit Card,City Medical Store,,Work commute
+TXN-00531,2026-12-20,DMart Household & Provisions,2714.99,Expense,Food,Debit Card,DMart,,
+TXN-00532,2026-12-13,DMRC Metro Smart Card Recharge,511.67,Expense,Travel,Cash,Delhi Metro,,Work commute
+TXN-00533,2026-12-17,Indian Oil Petrol Refill,788.29,Expense,Travel,Debit Card,Indian Oil,,Monthly recurring
+TXN-00534,2026-12-10,BigBasket Weekly Groceries,1119.71,Expense,Food,UPI,BigBasket,,
+TXN-00535,2026-12-09,Blinkit Express Grocery,342.13,Expense,Food,Debit Card,Blinkit,,
+TXN-00536,2026-12-31,Myntra Apparel Purchase,1241.74,Expense,Shopping,Cash,Myntra,,Personal spend
+TXN-00537,2026-12-15,Coursera Certification Fee,1680.96,Expense,Education,Credit Card,Coursera,,
+TXN-00538,2026-12-27,Myntra Apparel Purchase,2064.04,Expense,Shopping,Credit Card,Myntra,,Personal spend
+TXN-00539,2026-12-27,Croma Electronics Accessories,3864.55,Expense,Shopping,Cash,Croma,,Work commute
+TXN-00540,2026-12-11,BigBasket Weekly Groceries,1705.62,Expense,Food,Cash,BigBasket,,Monthly recurring
+TXN-00541,2026-12-06,Airtel Postpaid Bill,884.83,Expense,Bills,Credit Card,Airtel,,Verified receipt
+TXN-00542,2026-12-26,PVR IMAX Tickets & Popcorn,666.67,Expense,Entertainment,Debit Card,PVR Cinemas,,Verified receipt
+TXN-00543,2026-12-04,Myntra Apparel Purchase,2750.48,Expense,Shopping,UPI,Myntra,,Work commute
+TXN-00544,2026-12-22,Spotify Premium Plan,165.06,Expense,Entertainment,UPI,Spotify,,Weekend order
+TXN-00545,2026-12-15,Jio Mobile & Fiber Recharge,918.07,Expense,Bills,Cash,Jio,,
+TXN-00546,2026-12-05,Water Bill Payment,548.0,Expense,Bills,UPI,BWSSB,,Verified receipt
+TXN-00547,2026-12-18,Amazon Order Return Refund,1250.0,Refund,Shopping,UPI,Amazon,TXN-00537,Returned damaged item
+TXN-00548,2026-12-01,Swiggy Team Lunch Order,1850.0,Expense,,UPI,Swiggy,,Test Case 1 & 9: Missing category + 1st day of month
+TXN-00549,2026-12-10,Amazon Laptop Ergonomic Stand & Hub,4890.0,Expense,Shopping,Credit Card,Amazon,,Test Case 8: Budget exceeding transaction
+TXN-00550,2026-12-11,Swiggy Family Dinner Feast,2450.0,Expense,Food,UPI,Swiggy,,Test Case 8: Food budget breach
+TXN-00551,2026-12-11,Swiggy Order Item Missing Refund,340.0,Refund,Food,UPI,Swiggy,TXN-00550,Test Case 3: Refund subtracted from Food
+TXN-00552,2026-12-08,Local Kirana Cash Settlement,620.0,Expense,,Cash,Neighborhood Kirana,,Test Case 4: Uncategorised transaction
+TXN-00553,2026-12-09,Society Miscellaneous Repair Token,450.0,Expense,,UPI,RWA Office,,Test Case 4: Uncategorised transaction
+TXN-00554,2026-12-12,Neighborhood Tailor Alteration,380.0,Expense,,Cash,Master Tailor,,Test Case 4: Uncategorised transaction
+TXN-00555,2026-11-30,Zomato Month-End Celebration Dinner,1340.0,Expense,Food,Credit Card,Zomato,,Test Case 5 & 10: Last day of November
+TXN-00556,2026-12-31,BESCOM Year-End Electricity Settlement,1620.0,Expense,Bills,Net Banking,BESCOM,,Test Case 5 & 10: Last day of December
+TXN-00557,2024-02-29,Leap Year Medical Pharmacy Purchase,780.0,Expense,Healthcare,UPI,Apollo Pharmacy,,Test Case 6: Leap-year date
+TXN-00558,2026-12-10,Amazon Laptop Ergonomic Stand & Hub,4890.0,Expense,Shopping,Credit Card,Amazon,,Test Case 2: Duplicate record
+TXN-00559,2026-12-05,Corrupted Negative Amount Entry,-450.0,Expense,Food,UPI,Swiggy,,Test Case 7: Invalid negative amount
+TXN-00560,2026-12-06,Corrupted Zero Amount Entry,0.0,Expense,Travel,Cash,Ola,,Test Case 7: Invalid zero amount
+TXN-00561,2026-13-45,Corrupted Month Date Entry,299.0,Expense,Bills,UPI,Jio,,Test Case 7: Invalid calendar date

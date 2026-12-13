@@ -1,0 +1,4 @@
+transaction_id,transaction_date,description,amount,transaction_type,category,payment_method,merchant_name,refund_reference,notes
+TXN-00554,2026-12-12,Neighborhood Tailor Alteration,380.00,Expense,Uncategorised,Cash,Master Tailor,,Test Case 4: Uncategorised transaction
+TXN-00553,2026-12-09,Society Miscellaneous Repair Token,450.00,Expense,Uncategorised,UPI,RWA Office,,Test Case 4: Uncategorised transaction
+TXN-00552,2026-12-08,Local Kirana Cash Settlement,620.00,Expense,Uncategorised,Cash,Neighborhood Kirana,,Test Case 4: Uncategorised transaction

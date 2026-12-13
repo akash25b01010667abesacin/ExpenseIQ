@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+data/
+backend/*.db
+__pycache__/
+.pytest_cache/
+.vercel/
+
+

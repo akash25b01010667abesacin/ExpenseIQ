@@ -1,0 +1,6 @@
+{
+  "name": "ExpenseIQ",
+  "description": "Personal Expense Tracker and Budget Dashboard — Take Control of Your Money. Integrated with Python categorisation, Oracle SQL/PLSQL budget validation, FastAPI, Power BI, and CSV workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
